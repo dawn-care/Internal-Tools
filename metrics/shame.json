@@ -168,7 +168,14 @@
       "category": "follow_through",
       "type": "idle_author",
       "pr": 488
+    },
+    {
+      "at": "2026-11-29T01:40:48.800Z",
+      "login": "ashton-michelstein",
+      "category": "pr_size",
+      "type": "behemoth",
+      "pr": 488
     }
   ],
-  "updatedAt": "2026-11-29T01:18:52.881Z"
+  "updatedAt": "2026-11-29T01:40:48.800Z"
 }
