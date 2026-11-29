@@ -154,7 +154,21 @@
       "category": "follow_through",
       "type": "idle_author",
       "pr": 488
+    },
+    {
+      "at": "2026-11-29T01:18:52.881Z",
+      "login": "ha4716",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 477
+    },
+    {
+      "at": "2026-11-29T01:18:52.881Z",
+      "login": "ashton-michelstein",
+      "category": "follow_through",
+      "type": "idle_author",
+      "pr": 488
     }
   ],
-  "updatedAt": "2026-11-28T02:42:50.777Z"
+  "updatedAt": "2026-11-29T01:18:52.881Z"
 }
