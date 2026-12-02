@@ -189,7 +189,14 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 477
+    },
+    {
+      "at": "2026-12-02T16:09:05.683Z",
+      "login": "ha4716",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 477
     }
   ],
-  "updatedAt": "2026-12-01T02:09:17.394Z"
+  "updatedAt": "2026-12-02T16:09:05.683Z"
 }
