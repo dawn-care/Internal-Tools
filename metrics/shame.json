@@ -196,7 +196,19 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 477
+    },
+    {
+      "at": "2026-12-02T21:15:07.305Z",
+      "login": "dgh4572",
+      "category": "other",
+      "type": "manual",
+      "reason": "hates freakbot freakiness",
+      "by": "saltyypanda",
+      "endorsedBy": [
+        "ashton-michelstein",
+        "jmd9268"
+      ]
     }
   ],
-  "updatedAt": "2026-12-02T16:09:05.683Z"
+  "updatedAt": "2026-12-02T21:15:07.305Z"
 }
