@@ -220,7 +220,19 @@
         "jmd9268",
         "ha4716"
       ]
+    },
+    {
+      "at": "2026-12-03T04:19:12.261Z",
+      "login": "ha4716",
+      "category": "communication",
+      "type": "manual",
+      "reason": "calling tess autistic",
+      "by": "dgh4572",
+      "endorsedBy": [
+        "ashton-michelstein",
+        "saltyypanda"
+      ]
     }
   ],
-  "updatedAt": "2026-12-02T23:50:34.275Z"
+  "updatedAt": "2026-12-03T04:19:12.261Z"
 }
