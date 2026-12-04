@@ -251,7 +251,21 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 477
+    },
+    {
+      "at": "2026-12-04T08:40:17.665Z",
+      "login": "dgh4572",
+      "category": "sleep",
+      "type": "late_night",
+      "pr": 494
+    },
+    {
+      "at": "2026-12-04T08:40:17.665Z",
+      "login": "dgh4572",
+      "category": "pr_size",
+      "type": "behemoth",
+      "pr": 494
     }
   ],
-  "updatedAt": "2026-12-03T18:12:27.175Z"
+  "updatedAt": "2026-12-04T08:40:17.665Z"
 }
