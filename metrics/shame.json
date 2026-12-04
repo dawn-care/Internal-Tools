@@ -265,7 +265,21 @@
       "category": "pr_size",
       "type": "behemoth",
       "pr": 494
+    },
+    {
+      "at": "2026-12-04T09:42:16.133Z",
+      "login": "ha4716",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 477
+    },
+    {
+      "at": "2026-12-04T09:42:16.133Z",
+      "login": "saltyypanda",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 477
     }
   ],
-  "updatedAt": "2026-12-04T08:40:17.665Z"
+  "updatedAt": "2026-12-04T09:42:16.133Z"
 }
