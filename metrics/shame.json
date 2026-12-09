@@ -342,7 +342,14 @@
       "category": "follow_through",
       "type": "idle_author",
       "pr": 494
+    },
+    {
+      "at": "2026-12-09T21:04:52.539Z",
+      "login": "ha4716",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 477
     }
   ],
-  "updatedAt": "2026-12-09T05:49:31.645Z"
+  "updatedAt": "2026-12-09T21:04:52.539Z"
 }
