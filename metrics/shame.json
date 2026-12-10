@@ -349,7 +349,14 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 477
+    },
+    {
+      "at": "2026-12-10T09:41:45.710Z",
+      "login": "dgh4572",
+      "category": "follow_through",
+      "type": "idle_author",
+      "pr": 494
     }
   ],
-  "updatedAt": "2026-12-09T21:04:52.539Z"
+  "updatedAt": "2026-12-10T09:41:45.710Z"
 }
