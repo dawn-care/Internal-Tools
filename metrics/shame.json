@@ -370,7 +370,14 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 477
+    },
+    {
+      "at": "2026-12-12T11:10:22.328Z",
+      "login": "ashton-michelstein",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 494
     }
   ],
-  "updatedAt": "2026-12-11T20:56:39.218Z"
+  "updatedAt": "2026-12-12T11:10:22.328Z"
 }
