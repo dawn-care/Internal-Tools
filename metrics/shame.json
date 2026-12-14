@@ -391,7 +391,21 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 494
+    },
+    {
+      "at": "2026-12-14T07:57:56.709Z",
+      "login": "ha4716",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 477
+    },
+    {
+      "at": "2026-12-14T07:57:56.709Z",
+      "login": "ashton-michelstein",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 494
     }
   ],
-  "updatedAt": "2026-12-13T17:48:45.937Z"
+  "updatedAt": "2026-12-14T07:57:56.709Z"
 }
