@@ -412,7 +412,14 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 494
+    },
+    {
+      "at": "2026-12-16T12:29:49.854Z",
+      "login": "ashton-michelstein",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 494
     }
   ],
-  "updatedAt": "2026-12-16T01:14:26.530Z"
+  "updatedAt": "2026-12-16T12:29:49.854Z"
 }
