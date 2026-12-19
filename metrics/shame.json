@@ -447,7 +447,21 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 494
+    },
+    {
+      "at": "2026-12-19T07:58:46.312Z",
+      "login": "jmd9268",
+      "category": "follow_through",
+      "type": "idle_author",
+      "pr": 477
+    },
+    {
+      "at": "2026-12-19T07:58:46.312Z",
+      "login": "ashton-michelstein",
+      "category": "reviews",
+      "type": "slow_review",
+      "pr": 494
     }
   ],
-  "updatedAt": "2026-12-18T06:38:04.150Z"
+  "updatedAt": "2026-12-19T07:58:46.312Z"
 }
