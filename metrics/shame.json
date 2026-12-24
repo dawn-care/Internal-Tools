@@ -503,7 +503,14 @@
       "category": "reviews",
       "type": "slow_review",
       "pr": 494
+    },
+    {
+      "at": "2026-12-24T11:30:09.728Z",
+      "login": "jmd9268",
+      "category": "follow_through",
+      "type": "idle_author",
+      "pr": 477
     }
   ],
-  "updatedAt": "2026-12-23T10:05:42.313Z"
+  "updatedAt": "2026-12-24T11:30:09.728Z"
 }
