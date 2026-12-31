@@ -552,7 +552,14 @@
       "category": "follow_through",
       "type": "idle_author",
       "pr": 477
+    },
+    {
+      "at": "2026-12-31T10:59:11.125Z",
+      "login": "jmd9268",
+      "category": "follow_through",
+      "type": "idle_author",
+      "pr": 477
     }
   ],
-  "updatedAt": "2026-12-30T07:55:41.592Z"
+  "updatedAt": "2026-12-31T10:59:11.125Z"
 }
