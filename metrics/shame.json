@@ -573,7 +573,14 @@
       "category": "pr_size",
       "type": "behemoth",
       "pr": 495
+    },
+    {
+      "at": "2027-01-02T06:22:44.832Z",
+      "login": "jmd9268",
+      "category": "follow_through",
+      "type": "idle_author",
+      "pr": 477
     }
   ],
-  "updatedAt": "2027-01-02T04:45:14.575Z"
+  "updatedAt": "2027-01-02T06:22:44.832Z"
 }
