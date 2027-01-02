@@ -566,7 +566,14 @@
       "category": "follow_through",
       "type": "idle_author",
       "pr": 477
+    },
+    {
+      "at": "2027-01-02T04:45:14.575Z",
+      "login": "dgh4572",
+      "category": "pr_size",
+      "type": "behemoth",
+      "pr": 495
     }
   ],
-  "updatedAt": "2027-01-01T08:23:55.615Z"
+  "updatedAt": "2027-01-02T04:45:14.575Z"
 }
